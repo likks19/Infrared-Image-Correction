@@ -1,0 +1,19 @@
+# virtual env
+venv/
+.venv/
+env/
+
+# python
+__pycache__/
+*.pyc
+
+# pyinstaller
+build/
+dist/
+*.spec
+
+# editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+*.zip
